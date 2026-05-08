@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoList</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playwrite+DK+Uloopet+Guides&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            font-family: "Raleway", sans-serif;
+        }
+
+        body {
+            background-image: url('https://t4.ftcdn.net/jpg/04/94/85/25/360_F_494852538_r8ylVApdAY0YuWYCkWIsg5pDZkboERYI.jpg');
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .My-list {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            text-align: center;
+        }
+
+        h4 {
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        #todo-input {
+            padding: 10px;
+            width: 70%;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        #todo-input:focus {
+            border-color: #5c67f2;
+        }
+
+        #add-btn {
+            padding: 10px 15px;
+            background-color: #5c67f2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #add-btn:hover {
+            background-color: #4a54e1;
+        }
+
+        ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        li {
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            padding: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background-color: #f9f9f9;
+        }
+
+        .deletebtn {
+            background: transparent;
+            border: none;
+            color: #ff4d4d;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .deletebtn:hover {
+            color: #cc0000;
+            transform: scale(1.2);
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding: 12px 15px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 5px solid #5c67f2;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            overflow-x: auto;
+        }
+
+        li:hover {
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        li button {
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.2s;
+        }
+
+        .delbtn {
+            text-align: end;
+            color: rgb(250, 110, 110);
+        }
+
+        .Checkbox {
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+
+        }
+
+        .editbtn {
+            padding-right: 10px;
+            height: 15px;
+            width: 15px;
+            flex: 10;
+            text-align: end;
+            color: skyblue;
+        }
+
+        @media screen and (max-width:321px) {
+            #add-btn {
+                padding: 10px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="My-list">
+        <h4>To-Do List</h4>
+        <div class="input" id="Tasks-li">Total count: 0</div>
+        <input type="text" id="todo-input">
+        <button id="add-btn" onclick="addevent() ">
+            Add
+        </button>
+        <ul id="My-list">
+        </ul>
+    </div>
+    <script src="todolist.js">
+    </script>
+</body>
+
+</html>
